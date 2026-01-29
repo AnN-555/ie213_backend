@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: btth_3
+    env_file:
+      - .env
+    ports:
+      - "${PORT}:${PORT}"
+    command: node --watch index.js
